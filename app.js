@@ -279,7 +279,7 @@
 
       // Format WhatsApp message
       var waText = "Hello Galaxy Media! I want a free audit.\nName: " + name + "\nBusiness: " + (biz || "N/A") + "\nPhone: " + phone + (msg ? "\nNote: " + msg : "");
-      var waUrl = "https://wa.me/919569367009?text=" + encodeURIComponent(waText);
+      var waUrl = "https://wa.me/919120972220?text=" + encodeURIComponent(waText);
 
       window.showToast("Audit request submitted! Redirecting to WhatsApp...");
       setTimeout(function () {
