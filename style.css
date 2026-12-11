@@ -1498,3 +1498,367 @@ footer a:hover { color: var(--accent); padding-left: 3px; }
   font-size: 18px;
 }
 
+/* ================= About Page: White-Theme Full-Width Studio Photo Hero ================= */
+.hero.hero-photo {
+  position: relative;
+  color: var(--ink);
+  background: #FFFFFF;
+  padding: 0;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+}
+
+.hp-stage {
+  position: relative;
+  background: #FFFFFF;
+  container-type: inline-size;
+}
+
+/* Full-width photo edge-to-edge on both laptop & mobile — zero empty side gaps, zero cropping */
+.hp-media {
+  position: relative;
+  width: 100%;
+  margin: 0;
+  background: #FFFFFF;
+  overflow: hidden;
+}
+
+.hp-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+/* Soft white top edge feather */
+.hp-media::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.28) 0%, rgba(255, 255, 255, 0) 4.5%);
+}
+
+/* Silky white frosted gradient shadow at bottom edge (blends cleanly below #GALAXYTEAM into white page) */
+.hp-media::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 6.5%;
+  z-index: 2;
+  pointer-events: none;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.78) 58%, #FFFFFF 100%);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 58%);
+  mask-image: linear-gradient(180deg, transparent 0%, #000 58%);
+}
+
+/* 2-column Orbit Core minimal text overlay cleanly positioned above #GALAXYTEAM */
+.hero-photo .hp-text {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 11.8%;
+  z-index: 4;
+  max-width: min(88cqw, 1520px);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: clamp(36px, 5cqw, 96px);
+  align-items: end;
+  padding-top: 0;
+  padding-bottom: 0;
+  background: transparent;
+}
+
+.hp-head { grid-column: 1; }
+.hp-head .eyebrow { display: none; margin-bottom: 10px; color: var(--accent); }
+.hp-head .eyebrow::before { background: var(--accent); }
+.hp-side { grid-column: 2; }
+
+.hero-photo h1 {
+  color: #FFFFFF;
+  margin: 0;
+  font-size: clamp(26px, 3.25cqw, 64px);
+  max-width: none;
+  line-height: 1.06;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+.h-ln { display: inline-block; white-space: nowrap; }
+@media(max-width: 900px) {
+  .hp-br { display: none; }
+  .h-ln { display: inline; white-space: normal; }
+}
+
+.hero-photo .lead {
+  color: #F3F0E8;
+  margin: 0;
+  max-width: none;
+  font-size: clamp(14.5px, 1.25cqw, 24px);
+  line-height: 1.5;
+  font-weight: 500;
+  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.65);
+}
+
+.hp-side .btns { margin: clamp(12px, 1.15cqw, 22px) 0 0; }
+.hero-photo .hp-side .btn {
+  padding: clamp(10px, 0.9cqw, 16px) clamp(18px, 1.8cqw, 32px);
+  font-size: clamp(13.5px, 1.05cqw, 20px);
+}
+.hero-photo .hp-side .btn-2 {
+  background: rgba(16, 19, 25, 0.36);
+  color: #FFFFFF;
+  border-color: rgba(255, 255, 255, 0.42);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  box-shadow: none;
+}
+.hero-photo .hp-side .btn-2:hover {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: #FFFFFF;
+}
+
+/* Responsive Tablet & Mobile: keep FULL framed mobile photo edge-to-edge and place text cleanly below on white */
+@media(max-width: 900px) {
+  .hp-media img {
+    aspect-ratio: 2880 / 2016;
+  }
+  .hp-media::before {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.25) 0%, rgba(255, 255, 255, 0) 5%);
+  }
+  .hp-media::after {
+    height: 6%;
+  }
+  .hero-photo .hp-text {
+    position: relative;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    max-width: var(--maxw);
+    grid-template-columns: 1fr;
+    row-gap: 14px;
+    padding-top: 20px;
+    padding-bottom: 34px;
+    background: #FFFFFF;
+  }
+  .hp-head, .hp-side { grid-column: 1; }
+  .hp-head .eyebrow { display: inline-flex; }
+  .hero-photo h1 {
+    color: var(--ink);
+    max-width: none;
+    font-size: clamp(26px, 6.8vw, 36px);
+    text-shadow: none;
+  }
+  .hero-photo .lead {
+    color: var(--ink2);
+    font-size: 15.5px;
+    text-shadow: none;
+  }
+  .hero-photo .hp-side .btn {
+    padding: 13px 24px;
+    font-size: 15px;
+  }
+  .hero-photo .hp-side .btn-2 {
+    background: #FFFFFF;
+    color: var(--ink);
+    border-color: var(--line);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    box-shadow: var(--sh1);
+  }
+  .hero-photo .hp-side .btn-2:hover {
+    border-color: var(--ink);
+    box-shadow: var(--sh2);
+  }
+}
+
+/* Leadership / Founders section (Clean White Theme Card Style) */
+.founder-card {
+  background: #FFFFFF;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  box-shadow: var(--sh1);
+}
+.founder-card:hover {
+  border-color: rgba(227, 82, 19, 0.45);
+  box-shadow: var(--sh2);
+}
+.founder-card h3 { color: var(--ink); margin-bottom: 3px; }
+.founder-card p { color: var(--ink2); font-size: 15px; }
+.founder-badge {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 16px;
+}
+.founder-photo {
+  flex: none;
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  border: 2px solid rgba(227, 82, 19, 0.25);
+  box-shadow: 0 8px 20px -6px rgba(16, 19, 25, 0.24);
+  background: var(--bg2);
+}
+@media(max-width: 520px) {
+  .founder-photo {
+    width: 68px;
+    height: 68px;
+  }
+}
+.founder-role {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+/* ================= Home Page: White-Theme Founders Strip ================= */
+.fo-strip {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  max-width: 880px;
+  margin-inline: auto;
+  background: #FFFFFF;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 28px 34px;
+  box-shadow: var(--sh1);
+  transition: box-shadow 0.35s, border-color 0.35s;
+}
+.fo-strip:hover {
+  box-shadow: var(--sh2);
+  border-color: var(--line2);
+}
+.fo-faces {
+  display: flex;
+  flex: none;
+  align-items: center;
+}
+.fo-faces img {
+  width: 102px;
+  height: 102px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  border: 4px solid #FFFFFF;
+  box-shadow: 0 10px 24px -10px rgba(16, 19, 25, 0.32);
+  background: var(--bg2);
+}
+.fo-faces img + img {
+  margin-left: -26px;
+}
+.fo-copy .eyebrow {
+  margin-bottom: 6px;
+}
+.fo-copy h2 {
+  margin: 0 0 8px;
+  font-size: clamp(22px, 2.7vw, 29px);
+  line-height: 1.18;
+  color: var(--ink);
+}
+.fo-copy p {
+  margin: 0 0 16px;
+  font-size: 15.5px;
+  color: var(--ink2);
+}
+@media(max-width: 760px) {
+  .fo-strip {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+    padding: 26px 20px;
+  }
+  .fo-faces {
+    justify-content: center;
+  }
+  .fo-faces img {
+    width: 86px;
+    height: 86px;
+  }
+  .fo-faces img + img {
+    margin-left: -20px;
+  }
+  .fo-copy .eyebrow {
+    justify-content: center;
+  }
+}
+
+/* ================= Subpage Footers: Compact "Led by" Founders Pill ================= */
+.fo-foot {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 0 34px;
+  padding: 8px 22px 8px 8px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+  box-shadow: var(--sh1);
+  transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+}
+.fo-foot:hover {
+  transform: translateY(-2px);
+  border-color: rgba(227, 82, 19, 0.45);
+  box-shadow: var(--sh2);
+  padding-left: 8px;
+}
+.fo-faces2 {
+  display: flex;
+  flex: none;
+  align-items: center;
+}
+.fo-faces2 img {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  border: 2.5px solid #FFFFFF;
+  box-shadow: 0 4px 10px -4px rgba(16, 19, 25, 0.28);
+  background: var(--bg2);
+}
+.fo-faces2 img + img {
+  margin-left: -14px;
+}
+.fo-foot-t {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  line-height: 1.25;
+}
+.fo-foot-t b {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.fo-foot-t small {
+  font-size: 13px;
+  color: var(--accent);
+  font-weight: 700;
+}
+@media(max-width: 480px) {
+  .fo-foot {
+    border-radius: 22px;
+    padding-right: 16px;
+  }
+  .fo-foot-t b {
+    font-size: 14px;
+  }
+}
+
+
+
+
+

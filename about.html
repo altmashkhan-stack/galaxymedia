@@ -3,11 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About Us — Galaxy Media. Orai | We Build The Brands</title>
-<meta name="description" content="Galaxy Media is a marketing, video production, and AI automation agency based on Station Road, Orai. Here is who we are, our mission, and why local businesses trust us.">
+<title>About Us — Galaxy Media, Orai | Faiz, Altmash &amp; Prince</title>
+<meta name="description" content="Galaxy Media is a digital marketing, video production, and AI automation agency on Station Road, Orai — led by Faiz (Founder), Altmash (Co-Founder), and Prince (Managing Director).">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/team-hero.jpg" media="(min-width: 901px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/team-hero-mobile.jpg" media="(max-width: 900px)" fetchpriority="high">
 <link rel="icon" href="assets/logo.png" type="image/png">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="fx.css">
@@ -21,18 +23,6 @@
   <span class="blob b1"></span>
   <span class="blob b2"></span>
   <span class="blob b3"></span>
-</div>
-
-<!-- Top Location Strip -->
-<!-- <div class="top-strip">
-  <div class="top-strip-inner">
-    <span>📍 Station Road, Orai · Serving all of Jalaun &amp; Bundelkhand</span>
-    <div class="top-strip-phones">
-      <span>Direct Line: <a href="tel:+919569367009">+91 9569367009</a></span>
-      <span>·</span>
-      <span><a href="tel:+919120972220">+91 9120972220</a></span> -->
-    </div>
-  </div>
 </div>
 
 <!-- Header / Navigation -->
@@ -54,40 +44,27 @@
   </div>
 </header>
 
-<!-- About Hero -->
-<section class="hero" style="padding-bottom:40px">
-  <div class="hero-deco" aria-hidden="true">
-    <span class="dr"></span><span class="dr a"></span><span class="dr b"></span><span class="dr c"></span>
-    <span class="sp"><i class="dot"></i></span>
-    <span class="sp s2"><i class="dot"></i></span>
-    <span class="sp s3"><i class="dot"></i></span>
-  </div>
-  <div class="wrap">
-    <div class="hero-split">
-      <div class="hs-text">
+<!-- About Studio Photo Hero (Orbit Core Style — Full Photo Visible on Mobile & Laptop) -->
+<section id="main" class="hero hero-photo">
+  <div class="hp-stage">
+    <div class="hp-media">
+      <picture>
+        <source media="(max-width: 900px)" srcset="assets/team-hero-mobile.jpg">
+        <img src="assets/team-hero.jpg" width="5120" height="2880" fetchpriority="high" decoding="async" alt="Galaxy Media founders: Altmash (Co-Founder), Faiz (Founder), and Prince (Managing Director) at the Orai studio">
+      </picture>
+    </div>
+    <div class="wrap hp-text">
+      <div class="hp-head">
         <p class="eyebrow">About Galaxy Media</p>
-        <h1>An agency that actually sits in Orai.</h1>
-        <p class="lead">
-          Not an outsourced agency 500 kilometers away running your business from an Excel sheet. We are located right on Station Road. We can walk into your showroom, shoot in the afternoon, and know the pulse of Bundelkhand.
-        </p>
+        <h1>A marketing<br class="hp-br"> agency that<br class="hp-br"> <span class="h-ln">actually sits in Orai.</span></h1>
       </div>
-      <div class="fx-scene fx rv d2" aria-hidden="true">
-        <div class="stage">
-          <span class="fx-blob fb1"></span><span class="fx-blob fb2"></span><span class="fx-blob fb3"></span>
-          <svg class="ab-lines" viewBox="0 0 100 100" preserveAspectRatio="none">
-            <line x1="50" y1="52" x2="24" y2="20"/>
-            <line x1="50" y1="52" x2="77" y2="22"/>
-            <line x1="50" y1="52" x2="16" y2="70"/>
-            <line x1="50" y1="52" x2="83" y2="68"/>
-          </svg>
-          <span class="ab-rip"><i></i><i></i><i></i></span>
-          <span class="ab-pin"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12zm0-9a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg></span>
-          <span class="ab-chip" style="left:24%;top:20%;background:#2A6DB5;transform:translate(-50%,-50%);">Konch</span>
-          <span class="ab-chip" style="left:77%;top:22%;background:#7A4FC0;transform:translate(-50%,-50%);">Kalpi</span>
-          <span class="ab-chip" style="left:16%;top:70%;background:#26997B;transform:translate(-50%,-50%);">Jhansi</span>
-          <span class="ab-chip" style="left:83%;top:68%;background:#C2417C;transform:translate(-50%,-50%);">Jalaun</span>
-          <span class="fx-card ab-card">📍 Station Road, Orai</span>
-          <span class="fx-spark sp1"></span><span class="fx-spark sp2"></span><span class="fx-spark sp3"></span><span class="fx-spark sp4"></span>
+      <div class="hp-side">
+        <p class="lead">
+          Not a team in a metro handling your account from a spreadsheet. We are on Station Road in Orai. We walk into your shop, shoot there in the afternoon, and know what drives customers in this market.
+        </p>
+        <div class="btns">
+          <a class="btn btn-1" href="contact.html">Get a free audit <span class="ar">→</span></a>
+          <a class="btn btn-2" href="#founders">Meet the founders</a>
         </div>
       </div>
     </div>
@@ -160,6 +137,52 @@
   </div>
 </section>
 
+<!-- Leadership / Founders Section -->
+<section class="soft" id="founders">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">The Leadership</p>
+      <h2>Hands-on leadership. Zero middlemen.</h2>
+      <p class="lead">When you work with Galaxy Media, you work directly with the founders leading your strategy, shoots, and campaigns.</p>
+    </div>
+
+    <div class="grid g3">
+      <article class="card founder-card rv">
+        <div class="founder-badge">
+          <img class="founder-photo" src="assets/founder-faiz.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="Faiz — Founder of Galaxy Media">
+          <div>
+            <h3>Faiz</h3>
+            <div class="founder-role">Founder</div>
+          </div>
+        </div>
+        <p>Leads brand vision, business strategy, and client growth across Orai and Bundelkhand — turning local showrooms and stores into recognized category leaders.</p>
+      </article>
+
+      <article class="card founder-card rv d1">
+        <div class="founder-badge">
+          <img class="founder-photo" src="assets/founder-altmash.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="Altmash — Co-Founder of Galaxy Media">
+          <div>
+            <h3>Altmash</h3>
+            <div class="founder-role">Co-Founder</div>
+          </div>
+        </div>
+        <p>Drives technology, web architecture, performance ad systems, and Galaxy AI automation — tying every rupee of spend to measurable phone calls and leads.</p>
+      </article>
+
+      <article class="card founder-card rv d2">
+        <div class="founder-badge">
+          <img class="founder-photo" src="assets/founder-prince.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="Prince — Managing Director of Galaxy Media">
+          <div>
+            <h3>Prince</h3>
+            <div class="founder-role">Managing Director</div>
+          </div>
+        </div>
+        <p>Oversees agency operations, creative shoots, and day-to-day client execution so every reel, campaign, and showroom visit stays sharp and on schedule.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- Call to action band -->
 <section class="tight">
   <div class="wrap">
@@ -177,6 +200,17 @@
 <!-- FOOTER -->
 <footer>
   <div class="wrap">
+    <a class="fo-foot" href="about.html#founders">
+      <span class="fo-faces2">
+        <img src="assets/founder-faiz.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="Faiz">
+        <img src="assets/founder-altmash.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="Altmash">
+        <img src="assets/founder-prince.jpg" width="1080" height="1080" loading="lazy" decoding="async" alt="Prince">
+      </span>
+      <span class="fo-foot-t">
+        <b>Led by Faiz, Altmash &amp; Prince</b>
+        <small>Meet the founders →</small>
+      </span>
+    </a>
     <div class="f-top">
       <div>
         <a class="brand" href="index.html" style="margin-bottom:14px">
@@ -243,4 +277,3 @@
 <script src="app.js"></script>
 </body>
 </html>
-
